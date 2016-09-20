@@ -2,4 +2,4 @@
 ## Weekly progress
 ### Week 1 (September 15-21, 2016)
 - Completed the setting up of Github repository for this project.
-- Consulted the course instructor.
+- Reviewed some reference paper related to this assignment.
