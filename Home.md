@@ -13,3 +13,7 @@
 ### Week 3 (September 29-05, 2016)
 - Developed pseudo-code to implement RARED in ns-3.25.
 - Consulted the course instructor to review the architecture design and pseudo-code of RARED in ns-3.25.
+
+### week 4 (October 06-11, 2016)
+-   Developed and Uploaded the code to implement RARED in ns-3.25.
+-   Consulted the course instructor to review the design and the code.
