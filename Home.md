@@ -21,3 +21,7 @@
 ### Week 5 (October 13-19, 2016)
 -   Developed and Uploaded the code to implement the comparison example between RED & RARED in ns-3.25.
 -   Consulted the course instructor to review the design and the code.
+
+### Week 6 (October 20- 26, 2016)
+-   Append Description, Attribute, Simulation and Example for RARED in ./red.rst file.
+-   Consulted the course instructor to resolve our queries and finally review our code.
