@@ -26,6 +26,6 @@
 -   Append Description, Attribute, Simulation and Example for RARED in ./red.rst file.
 -   Consulted the course instructor to resolve our queries and finally review our code.
 
-### Week 7 (October 27- 26, 2016)
+### Week 7 (October 27- 01, 2016)
 -   Append Test Case for RARED.
 -   Consulted the course instructor to resolve our queries and finally review our code.
