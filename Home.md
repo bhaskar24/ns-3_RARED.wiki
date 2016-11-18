@@ -45,4 +45,4 @@ Successfully completed the implementation of RARED Algorithm (Except the Test Ca
 -   src/test/adaptive-red-queue-disc-test-suite.cc
 
 ### List of files newly added:
--   src/traffic-control/examples/red-vs-rared.cc
+-   `src/traffic-control/examples/red-vs-rared.cc`
