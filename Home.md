@@ -2,6 +2,8 @@
 ## Weekly progress
 ### Week 1 (September 15-21, 2016)
 - Completed setting up of Github repository for this project.
+- Installed Mercurial and Git on our systems.
+- Studied how to compile and run programs on ns-3.
 - Reviewed some reference paper related to this assignment.
 
 ### Week 2 (September 22-28, 2016)
@@ -27,5 +29,20 @@
 -   Consulted the course instructor to resolve our queries and finally review our code.
 
 ### Week 7 (October 27- 01, 2016)
+-   Made changes according to the specifications given by the instructor.
 -   Append Test Case for RARED.
--   Consulted the course instructor to resolve our queries and finally review our code.
+-   Ran test.py and verified that RARED does not affect the existing ns-3 code.
+-   Successfully completed our project.
+
+## Summary
+Successfully completed the implementation of RARED Algorithm (Except the Test Cases) in ns-3.
+
+### List of files modified:
+-   src/traffic-control/model/red-queue-disc.cc
+-   src/traffic-control/model/red-queue-disc.h
+-   src/traffic-control/examples/wscript
+-   src/traffic-control/doc/red.rst
+-   src/test/adaptive-red-queue-disc-test-suite.cc
+
+### List of files newly added:
+-   src/traffic-control/examples/red-vs-rared.cc
