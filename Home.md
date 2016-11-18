@@ -35,7 +35,7 @@
 -   Successfully completed our project.
 
 ## Summary
-Successfully completed the implementation of RARED Algorithm (Except the Test Cases) in ns-3.
+Successfully completed the implementation of RARED Algorithm (Except the Test Cases) in ns-3.25.
 
 ### List of files modified:
 -   src/traffic-control/model/red-queue-disc.cc
