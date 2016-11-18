@@ -38,11 +38,11 @@
 Successfully completed the implementation of RARED Algorithm (Except the Test Cases) in ns-3.25.
 
 ### List of files modified:
--   src/traffic-control/model/red-queue-disc.cc
--   src/traffic-control/model/red-queue-disc.h
--   src/traffic-control/examples/wscript
--   src/traffic-control/doc/red.rst
--   src/test/adaptive-red-queue-disc-test-suite.cc
+-   `src/traffic-control/model/red-queue-disc.cc`
+-   `src/traffic-control/model/red-queue-disc.h`
+-   `src/traffic-control/examples/wscript`
+-   `src/traffic-control/doc/red.rst`
+-   `src/test/adaptive-red-queue-disc-test-suite.cc`
 
 ### List of files newly added:
 -   `src/traffic-control/examples/red-vs-rared.cc`
